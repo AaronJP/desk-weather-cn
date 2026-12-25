@@ -1,0 +1,40 @@
+{
+    "city": {
+        "type": "entry",
+        "default": "",
+        "description": "城市",
+        "tooltip": "例如：台中、东京、London，也可以填座标：25.03, 121.56。留空时用电脑时区的城市"
+    },
+    "auto": {
+        "type": "switch",
+        "default": false,
+        "description": "用网路位置自动定位",
+        "tooltip": "用网路 IP 推测你在哪个城市，会连到 get.geojs.io。只能准到城市，用 VPN 时会不准。定位不到时，或连的是学校的学术网路（TANet）时，用上面填的城市"
+    },
+    "scale": {
+        "type": "scale",
+        "default": 1.0,
+        "min": 0.8,
+        "max": 2.0,
+        "step": 0.1,
+        "description": "大小"
+    },
+    "opacity": {
+        "type": "scale",
+        "default": 0.9,
+        "min": 0.3,
+        "max": 1.0,
+        "step": 0.05,
+        "description": "背景不透明度"
+    },
+    "language": {
+        "type": "combobox",
+        "default": "s",
+        "description": "界面语言",
+        "tooltip": "选择天气卡片显示简体中文还是繁体中文",
+        "options": {
+            "简体中文": "s",
+            "繁體中文": "t"
+        }
+    }
+}
